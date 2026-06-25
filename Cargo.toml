@@ -12,6 +12,7 @@ repository = "https://github.com/ykrist/grb-sys2/"
 
 [build-dependencies]
 anyhow = "1.0.83"
+regex = "1"
 
 [dependencies]
 anyhow = { version = "1.0.83", optional = true }
